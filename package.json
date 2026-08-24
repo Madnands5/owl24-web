@@ -1,0 +1,35 @@
+{
+  "name": "owl24-web",
+  "version": "0.1.0",
+  "description": "Browser Real User Monitoring (RUM) SDK for owl24 — Core Web Vitals, page-load timing, and uncaught JS errors, sent to your owl24 dashboard.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "observability",
+    "rum",
+    "real-user-monitoring",
+    "web-vitals",
+    "apm",
+    "owl24"
+  ],
+  "homepage": "https://owl24.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Madnands5/owl24.git",
+    "directory": "packages/owl24-web"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "author": "Madnands5",
+  "license": "MIT",
+  "dependencies": {
+    "web-vitals": "^4.2.4"
+  }
+}
