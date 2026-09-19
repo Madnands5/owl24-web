@@ -1,6 +1,6 @@
 {
   "name": "owl24-web",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Browser Real User Monitoring (RUM) SDK for owl24 — Core Web Vitals, page-load timing, and uncaught JS errors, sent to your owl24 dashboard.",
   "type": "module",
   "main": "index.js",
