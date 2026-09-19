@@ -18,8 +18,7 @@
   "homepage": "https://owl24.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Madnands5/owl24.git",
-    "directory": "packages/owl24-web"
+    "url": "git+https://github.com/Madnands5/owl24-web.git"
   },
   "engines": {
     "node": ">=18"
